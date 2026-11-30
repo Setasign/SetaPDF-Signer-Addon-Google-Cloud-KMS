@@ -4,6 +4,7 @@ use setasign\SetaPDF\Signer\Module\GoogleCloudKMS\Module;
 use setasign\SetaPDF2\Core\Document;
 use setasign\SetaPDF2\Core\Writer\FileWriter;
 use setasign\SetaPDF2\Signer\Signature\Appearance\Dynamic as DynamicAppearance;
+use setasign\SetaPDF2\Signer\SignatureField;
 use setasign\SetaPDF2\Signer\Signer;
 
 require_once __DIR__ . '/../vendor/autoload.php';
@@ -42,7 +43,7 @@ $signer = new Signer($document);
 $field = $signer->addSignatureField(
     'Signature',
     1,
-    SetaPDF_Signer_SignatureField::POSITION_RIGHT_TOP,
+    SignatureField::POSITION_RIGHT_TOP,
     ['x' => -160, 'y' => -100],
     180,
     60
